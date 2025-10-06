@@ -1,0 +1,12 @@
+{
+  "name": "GalytvSupportBot",
+  "version": "1.0.0",
+  "description": "Telegram bot that forces users to join GALYTVSUPPORT channel before contacting support",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
